@@ -1127,3 +1127,136 @@ body[data-no-back] header [class*="back"],
 body[data-no-back] header [id*="back"] {
     display: none !important;
 }
+
+.sh_footer {
+  margin-top: 48px;
+  padding: 18px 84px 18px 28px;
+  background: linear-gradient(135deg, #f9c7d8 0%, #f5b4ca 100%);
+  border-top: 2px solid rgba(110, 47, 58, 0.14);
+  box-shadow: 0 -6px 20px rgba(110, 47, 58, 0.08);
+  color: #4a232a;
+}
+
+.sh_footer_inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.sh_footer_brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sh_footer_logo {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #fff8fa;
+  padding: 3px;
+}
+
+.sh_footer_copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.sh_footer_copy strong {
+  font-size: 0.95rem;
+  color: #5a252e;
+}
+
+.sh_footer_copy span {
+  font-size: 0.78rem;
+  color: #6e3740;
+}
+
+.sh_footer_social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.sh_footer_links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sh_social_btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff8fa;
+  color: #5a252e;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid rgba(90, 37, 46, 0.18);
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.sh_social_btn:hover {
+  background: #5a252e;
+  color: #fff8fa;
+  transform: translateY(-1px);
+}
+
+.sh_footer_meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  flex-wrap: wrap;
+}
+
+.sh_footer_team {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(90, 37, 46, 0.12);
+  color: #5a252e;
+  font-weight: 600;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 768px) {
+  .sh_footer {
+    padding: 18px 20px 72px;
+  }
+
+  .sh_footer_inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .sh_footer_brand,
+  .sh_footer_social,
+  .sh_footer_meta {
+    justify-content: center;
+  }
+}
+
+.sh_footer_divider {
+  color: rgba(90, 37, 46, 0.35);
+  font-weight: 600;
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .sh_footer_divider {
+    display: none;
+  }
+}
