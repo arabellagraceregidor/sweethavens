@@ -58,6 +58,24 @@
                 border-color: #7d3140;
                 box-shadow: 0 4px 12px rgba(140, 55, 70, 0.22);
             }
+            #adminOrders .filters button.on,
+            #adminOrders .filters button.active,
+            #adminOrders .filters button[aria-pressed="true"] {
+                background: linear-gradient(135deg, #964253, #7d3140);
+                color: #ffffff;
+                border-color: #7d3140;
+                box-shadow: 0 4px 12px rgba(140, 55, 70, 0.22);
+            }
+            body.dark #adminOrders .filters button.on,
+            body.dark #adminOrders .filters button.active,
+            html.dark #adminOrders .filters button.on,
+            html.dark #adminOrders .filters button.active,
+            [data-theme="dark"] #adminOrders .filters button.on,
+            [data-theme="dark"] #adminOrders .filters button.active {
+                background: #ff88b7;
+                color: #2b1621;
+                border-color: #ff88b7;
+            }
 
             #adminOrders .filters input[type="text"],
             #adminOrders .filters input[type="search"] {
